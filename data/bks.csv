@@ -1,0 +1,7 @@
+instance,file,n_customers,vehicles,distance,source
+C101_25,c101.txt,25,3,191.3,"Solomon 25-customer optimum (literature; not on SINTEF page; computed with 1-decimal truncated distances)"
+R101_25,r101.txt,25,8,617.1,"Solomon 25-customer optimum (literature; not on SINTEF page; computed with 1-decimal truncated distances)"
+RC101_25,rc101.txt,25,4,461.1,"Solomon 25-customer optimum (literature; not on SINTEF page; computed with 1-decimal truncated distances)"
+C1_2_1,c1_2_1.txt,,20,2704.57,"SINTEF; reproduced by our evaluator from data/bks_solutions"
+R1_2_1,r1_2_1.txt,,20,4784.11,"SINTEF; reproduced by our evaluator from data/bks_solutions"
+RC1_2_1,rc1_2_1.txt,,18,3602.80,"SINTEF; reproduced by our evaluator from data/bks_solutions"
