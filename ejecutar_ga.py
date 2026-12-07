@@ -28,9 +28,10 @@ def show(gen, evals, best_f, best_perm):
 
 r = run_ga(inst, generations=gens, seed=seed, on_generation=show)
 
-print(f"\nMejor individuo encontrado (f = {r.best_f:.2f}):")
-print("  lista:", " ".join(map(str, r.best_perm)))
+print("\nMejor individuo (lista):", " ".join(map(str, r.best_perm)))
+print("Rutas:")
 for i, route in enumerate(r.routes, 1):
     print(f"  camion {i}: " + "-".join(map(str, [0, *route, 0])))
-print(f"\nDistancia {r.distance:.2f} | camiones {r.vehicles} (K={inst.K}) | "
-      f"gap {100 * (r.distance - bks) / bks:.1f}% | evaluaciones {r.evals} | tiempo {r.seconds:.1f}s")
+print(f"\nUltima generacion: {gens} | mejor f = {r.best_f:.2f} | distancia {r.distance:.2f} | "
+      f"camiones {r.vehicles} (K={inst.K}) | gap {100 * (r.distance - bks) / bks:.1f}%")
+print(f"Evaluaciones {r.evals} | tiempo {r.seconds:.1f}s")
